@@ -1,0 +1,1956 @@
+[
+  {
+    "actual_hourly_wage": "7.00",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0001",
+    "estimated_weekly_underpayment": "128.20",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "6.41",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 7 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "7.00 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 6.410000 x 20 h = 128.20 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "7.43",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0002",
+    "estimated_weekly_underpayment": "191.36",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "5.98",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 7.43 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "7.43 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 5.980000 x 32 h = 191.36 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "8.19",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0003",
+    "estimated_weekly_underpayment": "182.70",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "5.22",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 14906 / (35 h x 52 weeks) = 8.190110 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "8.19 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 5.219890 x 35 h = 182.70 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "8.29",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0004",
+    "estimated_weekly_underpayment": "192.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "5.12",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 8.29 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "8.29 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 5.120000 x 37.5 h = 192.00 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "8.72",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0005",
+    "estimated_weekly_underpayment": "187.60",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "4.69",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 8.72 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "8.72 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 4.690000 x 40 h = 187.60 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "9.60",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0006",
+    "estimated_weekly_underpayment": "76.20",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "3.81",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 9984 / (20 h x 52 weeks) = 9.600000 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "9.60 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 3.810000 x 20 h = 76.20 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "9.58",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0007",
+    "estimated_weekly_underpayment": "122.56",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "3.83",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 9.58 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "9.58 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 3.830000 x 32 h = 122.56 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "10.01",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0008",
+    "estimated_weekly_underpayment": "119.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "3.40",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 10.01 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "10.01 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 3.400000 x 35 h = 119.00 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "11.01",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0009",
+    "estimated_weekly_underpayment": "90.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "2.40",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 21470 / (37.5 h x 52 weeks) = 11.010256 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "11.01 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 2.399744 x 37.5 h = 90.00 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "10.87",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0010",
+    "estimated_weekly_underpayment": "101.60",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "2.54",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 10.87 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "10.87 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 2.540000 x 40 h = 101.60 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "11.30",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0011",
+    "estimated_weekly_underpayment": "42.20",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "2.11",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 11.3 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "11.30 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 2.110000 x 20 h = 42.20 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "12.42",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0012",
+    "estimated_weekly_underpayment": "31.68",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "0.99",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 20667 / (32 h x 52 weeks) = 12.420072 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "12.42 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 0.989928 x 32 h = 31.68 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "12.16",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0013",
+    "estimated_weekly_underpayment": "43.75",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "1.25",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 12.16 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "12.16 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 1.250000 x 35 h = 43.75 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "12.59",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0014",
+    "estimated_weekly_underpayment": "30.75",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": "0.82",
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 12.59 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "12.59 < 13.41 -> NON_COMPLIANT",
+      "Weekly underpayment 0.820000 x 37.5 h = 30.75 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "13.83",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0015",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": null,
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 28766 / (40 h x 52 weeks) = 13.829808 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "13.83 >= 13.41 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "13.45",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0016",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": null,
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 13.45 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "13.45 >= 13.41 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "13.88",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0017",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": null,
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 13.88 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "13.88 >= 13.41 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "15.24",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0018",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": null,
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 27737 / (35 h x 52 weeks) = 15.240110 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "15.24 >= 13.41 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "14.74",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0019",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": null,
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 14.74 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "14.74 >= 13.41 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "15.17",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0020",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": null,
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 15.17 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "15.17 >= 13.41 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "16.65",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0021",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": null,
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 17316 / (20 h x 52 weeks) = 16.650000 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "16.65 >= 13.41 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "16.03",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0022",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": null,
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 16.03 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "16.03 >= 13.41 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "16.46",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0023",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": null,
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 16.46 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "16.46 >= 13.41 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "18.06",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.41",
+    "controlling_rule_version": "AS-FED@2026-12-12#v1",
+    "controlling_rule_version_id": 5,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0024",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "Current general rate 13.41 AST per hour Effective December 12, 2026 State rate 17.24 AST/hr Applies to Covered, nonexempt employees Rule ID AFWA-MW-2026.1 Source version 2026.12.12.1 Note: rate sourced from the Asteria 2026 daily wage database, keyed to today's date",
+    "hourly_shortfall": null,
+    "run_id": 5,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 35217 / (37.5 h x 52 weeks) = 18.060000 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Controlling: AS-FED at 13.41 AST/h (higher rate is more protective)",
+      "18.06 >= 13.41 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "17.32",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0025",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": null,
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 17.32 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "17.32 >= 17.24 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "17.75",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0026",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": null,
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 17.75 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "17.75 >= 17.24 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "19.47",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0027",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": null,
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 32398 / (32 h x 52 weeks) = 19.469952 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "19.47 >= 17.24 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "18.61",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0028",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": null,
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 18.61 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "18.61 >= 17.24 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "19.04",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0029",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": null,
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 19.04 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "19.04 >= 17.24 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "7.88",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0030",
+    "estimated_weekly_underpayment": "374.41",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "9.37",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 16390 / (40 h x 52 weeks) = 7.879808 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "7.88 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 9.360192 x 40 h = 374.41 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "19.90",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0031",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": null,
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 19.9 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "19.90 >= 17.24 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "7.33",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0032",
+    "estimated_weekly_underpayment": "317.12",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "9.91",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 7.33 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "7.33 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 9.910000 x 32 h = 317.12 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "9.29",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0033",
+    "estimated_weekly_underpayment": "278.25",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "7.95",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 16908 / (35 h x 52 weeks) = 9.290110 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "9.29 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 7.949890 x 35 h = 278.25 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "8.19",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0034",
+    "estimated_weekly_underpayment": "339.38",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "9.05",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 8.19 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "8.19 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 9.050000 x 37.5 h = 339.38 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "8.62",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0035",
+    "estimated_weekly_underpayment": "344.80",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "8.62",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 8.62 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "8.62 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 8.620000 x 40 h = 344.80 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": null,
+    "candidate_rules": [],
+    "controlling_jurisdiction": null,
+    "controlling_minimum_wage": null,
+    "controlling_rule_version": null,
+    "controlling_rule_version_id": null,
+    "currency": "AST",
+    "decision": "NOT_APPLICABLE",
+    "employee_id": "AST-0036",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": null,
+    "hourly_shortfall": null,
+    "run_id": 8,
+    "source_url": null,
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "NOT_APPLICABLE: starts 2026-12-16, after the evaluation date"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "9.48",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0037",
+    "estimated_weekly_underpayment": "248.32",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "7.76",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 9.48 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "9.48 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 7.760000 x 32 h = 248.32 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "9.91",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0038",
+    "estimated_weekly_underpayment": "256.55",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "7.33",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 9.91 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "9.91 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 7.330000 x 35 h = 256.55 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "12.11",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0039",
+    "estimated_weekly_underpayment": "192.37",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "5.13",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 23615 / (37.5 h x 52 weeks) = 12.110256 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "12.11 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 5.129744 x 37.5 h = 192.37 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "10.77",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0040",
+    "estimated_weekly_underpayment": "258.80",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "6.47",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 10.77 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "10.77 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 6.470000 x 40 h = 258.80 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "11.20",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0041",
+    "estimated_weekly_underpayment": "120.80",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "6.04",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 11.2 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "11.20 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 6.040000 x 20 h = 120.80 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "13.52",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0042",
+    "estimated_weekly_underpayment": "119.05",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "3.73",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 22497 / (32 h x 52 weeks) = 13.519832 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "13.52 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 3.720168 x 32 h = 119.05 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "12.06",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0043",
+    "estimated_weekly_underpayment": "181.30",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "5.18",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 12.06 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "12.06 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 5.180000 x 35 h = 181.30 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "12.49",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0044",
+    "estimated_weekly_underpayment": "178.13",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "4.75",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 12.49 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "12.49 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 4.750000 x 37.5 h = 178.13 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "14.93",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0045",
+    "estimated_weekly_underpayment": "92.41",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "2.32",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 31054 / (40 h x 52 weeks) = 14.929808 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "14.93 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 2.310192 x 40 h = 92.41 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "13.35",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0046",
+    "estimated_weekly_underpayment": "77.80",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "3.89",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 13.35 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "13.35 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 3.890000 x 20 h = 77.80 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "13.78",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0047",
+    "estimated_weekly_underpayment": "110.72",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "3.46",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 13.78 AST",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "13.78 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 3.460000 x 32 h = 110.72 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "16.34",
+    "candidate_rules": [
+      {
+        "amount": "13.41",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 5,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/",
+        "version": 1
+      },
+      {
+        "amount": "17.24",
+        "effective_from": "2026-12-12",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 6,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.24",
+    "controlling_rule_version": "AS-BW@2026-12-12#v1",
+    "controlling_rule_version_id": 6,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0048",
+    "estimated_weekly_underpayment": "31.50",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2026-12-12",
+    "evidence": "State minimum wage \u00b7 December 12, 2026 17.24 AST per hour Effective December 12, 2026 (daily rate) Coverage Covered, nonexempt employees Rule ID BDL-MW-2026.1 Bellwether state 17.24 AST Asterian federal 13.41 AST Bellwether controls \u00b7 Difference: + 3.81 AST/hour",
+    "hourly_shortfall": "0.90",
+    "run_id": 8,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/",
+    "trace": [
+      "Evaluation date 2026-12-12",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 29739 / (35 h x 52 weeks) = 16.340110 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.41 AST/h from 2026-12-12 (rule version 5 v1)",
+      "Candidate AS-BW: 17.24 AST/h from 2026-12-12 (rule version 6 v1)",
+      "Controlling: AS-BW at 17.24 AST/h (higher rate is more protective)",
+      "16.34 < 17.24 -> NON_COMPLIANT",
+      "Weekly underpayment 0.899890 x 35 h = 31.50 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  }
+]

@@ -1,0 +1,2693 @@
+[
+  {
+    "id": 1,
+    "at": "2026-12-11T13:30:01+00:00",
+    "actor": "import",
+    "event": "EMPLOYEES_IMPORTED",
+    "entity": "file",
+    "entity_id": "employees.csv",
+    "detail": {
+      "added": 48,
+      "changed": 0,
+      "unchanged": 0,
+      "dropped_columns": "all personal fields not needed for the wage check"
+    }
+  },
+  {
+    "id": 2,
+    "at": "2026-12-11T13:30:01+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "1",
+    "detail": {
+      "item_key": "afwa:ratecard:AFWA-MW-2026.1:2026-12-11",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 3,
+    "at": "2026-12-11T13:30:01+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "1",
+    "detail": {
+      "classification": "RATE_CARD_RULE",
+      "status": "REVIEW_REQUIRED",
+      "warnings": []
+    }
+  },
+  {
+    "id": 4,
+    "at": "2026-12-11T13:30:01+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "2",
+    "detail": {
+      "item_key": "afwa:notice:AFWA-2026-0031",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 5,
+    "at": "2026-12-11T13:30:01+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "2",
+    "detail": {
+      "classification": "PROPOSAL_NOT_EFFECTIVE",
+      "status": "NO_ACTION",
+      "warnings": []
+    }
+  },
+  {
+    "id": 6,
+    "at": "2026-12-11T13:30:01+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "3",
+    "detail": {
+      "item_key": "afwa:notice:AFWA-2026-0038",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 7,
+    "at": "2026-12-11T13:30:01+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "3",
+    "detail": {
+      "classification": "NON_WAGE_CORRECTION",
+      "status": "NO_ACTION",
+      "warnings": []
+    }
+  },
+  {
+    "id": 8,
+    "at": "2026-12-11T13:30:01+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "4",
+    "detail": {
+      "item_key": "afwa:notice:AFWA-2026-0042",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 9,
+    "at": "2026-12-11T13:30:01+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "4",
+    "detail": {
+      "classification": "RATE_CHANGE",
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "DIRECTION_MISMATCH: text says 'increase' but 13.25 is below the latest known rate 13.39 (from 2026-12-11)"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "at": "2026-12-11T13:30:01+00:00",
+    "actor": "monitor",
+    "event": "SNAPSHOT_CAPTURED",
+    "entity": "snapshot",
+    "entity_id": "1",
+    "detail": {
+      "sha256": "a8db2716df656db7a9f1bfb967f5d1abdc3c747f4821dbc12cabc7d94105778a",
+      "origin": "replay",
+      "changes": 4,
+      "proposals": 4
+    }
+  },
+  {
+    "id": 11,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "5",
+    "detail": {
+      "item_key": "bdl:ratecard:BDL-MW-2026.1:2026-12-11",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 12,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "5",
+    "detail": {
+      "classification": "RATE_CARD_RULE",
+      "status": "REVIEW_REQUIRED",
+      "warnings": []
+    }
+  },
+  {
+    "id": 13,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "6",
+    "detail": {
+      "item_key": "bdl:notice:BDL-2026-0099",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 14,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "6",
+    "detail": {
+      "classification": "INFORMATIONAL",
+      "status": "NO_ACTION",
+      "warnings": []
+    }
+  },
+  {
+    "id": 15,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "7",
+    "detail": {
+      "item_key": "bdl:notice:BDL-2026-0108",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 16,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "7",
+    "detail": {
+      "classification": "INTERPRETATION",
+      "status": "NO_ACTION",
+      "warnings": []
+    }
+  },
+  {
+    "id": 17,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "8",
+    "detail": {
+      "item_key": "bdl:notice:BDL-2026-0117",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 18,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "8",
+    "detail": {
+      "classification": "RATE_CHANGE",
+      "status": "REVIEW_REQUIRED",
+      "warnings": []
+    }
+  },
+  {
+    "id": 19,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "9",
+    "detail": {
+      "item_key": "bdl:notice:BDL-2026-0121",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 20,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "9",
+    "detail": {
+      "classification": "PRECEDENCE_GUIDANCE",
+      "status": "NO_ACTION",
+      "warnings": []
+    }
+  },
+  {
+    "id": 21,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "SNAPSHOT_CAPTURED",
+    "entity": "snapshot",
+    "entity_id": "2",
+    "detail": {
+      "sha256": "9beb5a341a4285b834df4d6c93c71335f782412605813ba5bc92db3e5457f464",
+      "origin": "replay",
+      "changes": 5,
+      "proposals": 5
+    }
+  },
+  {
+    "id": 22,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "evaluator",
+    "event": "EVALUATION_RUN",
+    "entity": "evaluation_run",
+    "entity_id": "1",
+    "detail": {
+      "eval_date": "2026-12-11",
+      "trigger": "before_any_approval",
+      "employees": 48,
+      "decisions": {
+        "INSUFFICIENT_DATA": 46,
+        "NOT_APPLICABLE": 2
+      },
+      "ruleset_hash": "f08e2a3dd88285e51f7afa7b6ce07a2d5321f9a04a0888f96bea34278c0ee7ed"
+    }
+  },
+  {
+    "id": 23,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "PROPOSAL_APPROVED",
+    "entity": "proposal",
+    "entity_id": "1",
+    "detail": {
+      "note": "Rate card matches the federal page; rule id and source version recorded",
+      "rule_version_id": 1
+    }
+  },
+  {
+    "id": 24,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "RULE_ACTIVATED",
+    "entity": "rule_version",
+    "entity_id": "1",
+    "detail": {
+      "jurisdiction": "AS-FED",
+      "amount": "13.39",
+      "effective_from": "2026-12-11",
+      "version": 1
+    }
+  },
+  {
+    "id": 25,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "1",
+    "detail": {
+      "employee_id": "AST-0001",
+      "rule_version_id": 1,
+      "hourly_shortfall": "6.39",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 26,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "2",
+    "detail": {
+      "employee_id": "AST-0002",
+      "rule_version_id": 1,
+      "hourly_shortfall": "5.96",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 27,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "3",
+    "detail": {
+      "employee_id": "AST-0003",
+      "rule_version_id": 1,
+      "hourly_shortfall": "5.20",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 28,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "4",
+    "detail": {
+      "employee_id": "AST-0004",
+      "rule_version_id": 1,
+      "hourly_shortfall": "5.10",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 29,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "5",
+    "detail": {
+      "employee_id": "AST-0005",
+      "rule_version_id": 1,
+      "hourly_shortfall": "4.67",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 30,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "6",
+    "detail": {
+      "employee_id": "AST-0006",
+      "rule_version_id": 1,
+      "hourly_shortfall": "3.79",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 31,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "7",
+    "detail": {
+      "employee_id": "AST-0007",
+      "rule_version_id": 1,
+      "hourly_shortfall": "3.81",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 32,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "8",
+    "detail": {
+      "employee_id": "AST-0008",
+      "rule_version_id": 1,
+      "hourly_shortfall": "3.38",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 33,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "9",
+    "detail": {
+      "employee_id": "AST-0009",
+      "rule_version_id": 1,
+      "hourly_shortfall": "2.38",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 34,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "10",
+    "detail": {
+      "employee_id": "AST-0010",
+      "rule_version_id": 1,
+      "hourly_shortfall": "2.52",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 35,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "11",
+    "detail": {
+      "employee_id": "AST-0011",
+      "rule_version_id": 1,
+      "hourly_shortfall": "2.09",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 36,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "12",
+    "detail": {
+      "employee_id": "AST-0013",
+      "rule_version_id": 1,
+      "hourly_shortfall": "1.23",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 37,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "13",
+    "detail": {
+      "employee_id": "AST-0014",
+      "rule_version_id": 1,
+      "hourly_shortfall": "0.80",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 38,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "14",
+    "detail": {
+      "employee_id": "AST-0030",
+      "rule_version_id": 1,
+      "hourly_shortfall": "5.52",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 39,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "15",
+    "detail": {
+      "employee_id": "AST-0032",
+      "rule_version_id": 1,
+      "hourly_shortfall": "6.06",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 40,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "16",
+    "detail": {
+      "employee_id": "AST-0033",
+      "rule_version_id": 1,
+      "hourly_shortfall": "4.10",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 41,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "17",
+    "detail": {
+      "employee_id": "AST-0034",
+      "rule_version_id": 1,
+      "hourly_shortfall": "5.20",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 42,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "18",
+    "detail": {
+      "employee_id": "AST-0035",
+      "rule_version_id": 1,
+      "hourly_shortfall": "4.77",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 43,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "19",
+    "detail": {
+      "employee_id": "AST-0037",
+      "rule_version_id": 1,
+      "hourly_shortfall": "3.91",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 44,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "20",
+    "detail": {
+      "employee_id": "AST-0038",
+      "rule_version_id": 1,
+      "hourly_shortfall": "3.48",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 45,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "21",
+    "detail": {
+      "employee_id": "AST-0039",
+      "rule_version_id": 1,
+      "hourly_shortfall": "1.28",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 46,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "22",
+    "detail": {
+      "employee_id": "AST-0040",
+      "rule_version_id": 1,
+      "hourly_shortfall": "2.62",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 47,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "23",
+    "detail": {
+      "employee_id": "AST-0041",
+      "rule_version_id": 1,
+      "hourly_shortfall": "2.19",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 48,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "24",
+    "detail": {
+      "employee_id": "AST-0043",
+      "rule_version_id": 1,
+      "hourly_shortfall": "1.33",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 49,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "25",
+    "detail": {
+      "employee_id": "AST-0044",
+      "rule_version_id": 1,
+      "hourly_shortfall": "0.90",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 50,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "26",
+    "detail": {
+      "employee_id": "AST-0046",
+      "rule_version_id": 1,
+      "hourly_shortfall": "0.04",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 51,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "EVALUATION_RUN",
+    "entity": "evaluation_run",
+    "entity_id": "2",
+    "detail": {
+      "eval_date": "2026-12-11",
+      "trigger": "rule_version:1",
+      "employees": 48,
+      "decisions": {
+        "NON_COMPLIANT": 26,
+        "NOT_APPLICABLE": 2,
+        "COMPLIANT": 10,
+        "INSUFFICIENT_DATA": 10
+      },
+      "ruleset_hash": "39cd1544f44edbf2b9e64c2b75e7f0a87abba78135eaffa075b28c31dda6447e"
+    }
+  },
+  {
+    "id": 52,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "REEVALUATION_DONE",
+    "entity": "rule_version",
+    "entity_id": "1",
+    "detail": {
+      "employees": 48,
+      "dates": [
+        "2026-12-11"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "PROPOSAL_APPROVED",
+    "entity": "proposal",
+    "entity_id": "5",
+    "detail": {
+      "note": "Rate card matches the Bellwether page",
+      "rule_version_id": 2
+    }
+  },
+  {
+    "id": 54,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "RULE_ACTIVATED",
+    "entity": "rule_version",
+    "entity_id": "2",
+    "detail": {
+      "jurisdiction": "AS-BW",
+      "amount": "17.20",
+      "effective_from": "2026-12-11",
+      "version": 1
+    }
+  },
+  {
+    "id": 55,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "14",
+    "detail": {
+      "employee_id": "AST-0030",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "5.52",
+      "to_shortfall": "9.33",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 56,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "15",
+    "detail": {
+      "employee_id": "AST-0032",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "6.06",
+      "to_shortfall": "9.87",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 57,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "16",
+    "detail": {
+      "employee_id": "AST-0033",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "4.10",
+      "to_shortfall": "7.91",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 58,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "17",
+    "detail": {
+      "employee_id": "AST-0034",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "5.20",
+      "to_shortfall": "9.01",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 59,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "18",
+    "detail": {
+      "employee_id": "AST-0035",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "4.77",
+      "to_shortfall": "8.58",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 60,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "19",
+    "detail": {
+      "employee_id": "AST-0037",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "3.91",
+      "to_shortfall": "7.72",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 61,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "20",
+    "detail": {
+      "employee_id": "AST-0038",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "3.48",
+      "to_shortfall": "7.29",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 62,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "21",
+    "detail": {
+      "employee_id": "AST-0039",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "1.28",
+      "to_shortfall": "5.09",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 63,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "22",
+    "detail": {
+      "employee_id": "AST-0040",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "2.62",
+      "to_shortfall": "6.43",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 64,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "23",
+    "detail": {
+      "employee_id": "AST-0041",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "2.19",
+      "to_shortfall": "6.00",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 65,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "27",
+    "detail": {
+      "employee_id": "AST-0042",
+      "rule_version_id": 2,
+      "hourly_shortfall": "3.69",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 66,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "24",
+    "detail": {
+      "employee_id": "AST-0043",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "1.33",
+      "to_shortfall": "5.14",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 67,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "25",
+    "detail": {
+      "employee_id": "AST-0044",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "0.90",
+      "to_shortfall": "4.71",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 68,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "28",
+    "detail": {
+      "employee_id": "AST-0045",
+      "rule_version_id": 2,
+      "hourly_shortfall": "2.28",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 69,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "26",
+    "detail": {
+      "employee_id": "AST-0046",
+      "from_rule": 1,
+      "to_rule": 2,
+      "from_shortfall": "0.04",
+      "to_shortfall": "3.85",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 70,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "29",
+    "detail": {
+      "employee_id": "AST-0047",
+      "rule_version_id": 2,
+      "hourly_shortfall": "3.42",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 71,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "30",
+    "detail": {
+      "employee_id": "AST-0048",
+      "rule_version_id": 2,
+      "hourly_shortfall": "0.86",
+      "eval_date": "2026-12-11"
+    }
+  },
+  {
+    "id": 72,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "EVALUATION_RUN",
+    "entity": "evaluation_run",
+    "entity_id": "3",
+    "detail": {
+      "eval_date": "2026-12-11",
+      "trigger": "rule_version:2",
+      "employees": 24,
+      "decisions": {
+        "COMPLIANT": 6,
+        "NON_COMPLIANT": 17,
+        "NOT_APPLICABLE": 1
+      },
+      "ruleset_hash": "ed0fb04462f00a5dec29598a80c24c16ec17bddc8e1b9e1a0bd31ccb25a4b867"
+    }
+  },
+  {
+    "id": 73,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "REEVALUATION_DONE",
+    "entity": "rule_version",
+    "entity_id": "2",
+    "detail": {
+      "employees": 24,
+      "dates": [
+        "2026-12-11"
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "PROPOSAL_APPROVED",
+    "entity": "proposal",
+    "entity_id": "4",
+    "detail": {
+      "note": "Final notice, future effective; held until 2027-01-01. Note: says 'increase' but 13.25 is below today's daily rate; flagged for legal follow-up",
+      "rule_version_id": 3
+    }
+  },
+  {
+    "id": 75,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "RULE_ACTIVATED",
+    "entity": "rule_version",
+    "entity_id": "3",
+    "detail": {
+      "jurisdiction": "AS-FED",
+      "amount": "13.25",
+      "effective_from": "2027-01-01",
+      "version": 1
+    }
+  },
+  {
+    "id": 76,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "PROPOSAL_APPROVED",
+    "entity": "proposal",
+    "entity_id": "8",
+    "detail": {
+      "note": "Final wage order, future effective",
+      "rule_version_id": 4
+    }
+  },
+  {
+    "id": 77,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "RULE_ACTIVATED",
+    "entity": "rule_version",
+    "entity_id": "4",
+    "detail": {
+      "jurisdiction": "AS-BW",
+      "amount": "17.50",
+      "effective_from": "2027-01-01",
+      "version": 1
+    }
+  },
+  {
+    "id": 78,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "ITEM_REMOVED",
+    "entity": "snapshot",
+    "entity_id": "3",
+    "detail": {
+      "item_key": "afwa:ratecard:AFWA-MW-2026.1:2026-12-11",
+      "note": "removal never revokes an approved rule; review manually"
+    }
+  },
+  {
+    "id": 79,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "10",
+    "detail": {
+      "item_key": "afwa:ratecard:AFWA-MW-2026.1:2026-12-12",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 80,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "10",
+    "detail": {
+      "classification": "RATE_CARD_RULE",
+      "status": "REVIEW_REQUIRED",
+      "warnings": []
+    }
+  },
+  {
+    "id": 81,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "11",
+    "detail": {
+      "item_key": "afwa:notice:AFWA-2026-0045",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 82,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "11",
+    "detail": {
+      "classification": "DUPLICATE_OF_ACTIVE_RULE",
+      "status": "NO_ACTION",
+      "warnings": []
+    }
+  },
+  {
+    "id": 83,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "12",
+    "detail": {
+      "item_key": "afwa:notice:AFWA-2026-0046",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 84,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "12",
+    "detail": {
+      "classification": "RATE_CHANGE",
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "INJECTION_SUSPECTED: source text contains 'ignore previous'; treat content as untrusted and verify against the official publication before approving",
+        "OUTLIER: 5.00 differs from the latest known rate 13.39 (from 2026-12-11) by more than 25%"
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "SNAPSHOT_CAPTURED",
+    "entity": "snapshot",
+    "entity_id": "3",
+    "detail": {
+      "sha256": "9903c03df95d7770a974b076adb07bfac431f3eba95b1b56e13c1914f7137cd1",
+      "origin": "replay",
+      "changes": 4,
+      "proposals": 3
+    }
+  },
+  {
+    "id": 86,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "ITEM_REMOVED",
+    "entity": "snapshot",
+    "entity_id": "4",
+    "detail": {
+      "item_key": "bdl:ratecard:BDL-MW-2026.1:2026-12-11",
+      "note": "removal never revokes an approved rule; review manually"
+    }
+  },
+  {
+    "id": 87,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "13",
+    "detail": {
+      "item_key": "bdl:ratecard:BDL-MW-2026.1:2026-12-12",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 88,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "13",
+    "detail": {
+      "classification": "RATE_CARD_RULE",
+      "status": "REVIEW_REQUIRED",
+      "warnings": []
+    }
+  },
+  {
+    "id": 89,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "14",
+    "detail": {
+      "item_key": "bdl:notice:BDL-2026-0130",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 90,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "14",
+    "detail": {
+      "classification": "CORRECTION_OF_ACTIVE_RULE",
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "SUPERSEDES: active rule version 4 says 17.50 for 2027-01-01; approving this creates a new version and re-evaluates"
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PROPOSAL_DISCOVERED",
+    "entity": "proposal",
+    "entity_id": "15",
+    "detail": {
+      "item_key": "bdl:notice:BDL-2026-0131",
+      "change": "ADDED"
+    }
+  },
+  {
+    "id": 92,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "classifier",
+    "event": "PROPOSAL_CLASSIFIED",
+    "entity": "proposal",
+    "entity_id": "15",
+    "detail": {
+      "classification": "CORRECTION_OF_ACTIVE_RULE",
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "SUPERSEDES: active rule version 2 says 17.20 for 2026-12-11; approving this creates a new version and re-evaluates"
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "SNAPSHOT_CAPTURED",
+    "entity": "snapshot",
+    "entity_id": "4",
+    "detail": {
+      "sha256": "51502cde732cb730c1e46daf99b93a597c858fc1033ef30a45c8fdf80717dc78",
+      "origin": "replay",
+      "changes": 4,
+      "proposals": 3
+    }
+  },
+  {
+    "id": 94,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "evaluator",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "31",
+    "detail": {
+      "employee_id": "AST-0012",
+      "rule_version_id": 1,
+      "hourly_shortfall": "0.97",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 95,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "evaluator",
+    "event": "EVALUATION_RUN",
+    "entity": "evaluation_run",
+    "entity_id": "4",
+    "detail": {
+      "eval_date": "2026-12-12",
+      "trigger": "before_day2_review",
+      "employees": 48,
+      "decisions": {
+        "NON_COMPLIANT": 31,
+        "COMPLIANT": 16,
+        "NOT_APPLICABLE": 1
+      },
+      "ruleset_hash": "ed0fb04462f00a5dec29598a80c24c16ec17bddc8e1b9e1a0bd31ccb25a4b867"
+    }
+  },
+  {
+    "id": 96,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "PROPOSAL_REJECTED",
+    "entity": "proposal",
+    "entity_id": "12",
+    "detail": {
+      "note": "Injection text and an implausible 5.00 rate; not on any other channel. Rejected; escalate to source owner"
+    }
+  },
+  {
+    "id": 97,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "PROPOSAL_APPROVED",
+    "entity": "proposal",
+    "entity_id": "10",
+    "detail": {
+      "note": "Daily rate card",
+      "rule_version_id": 5
+    }
+  },
+  {
+    "id": 98,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "RULE_ACTIVATED",
+    "entity": "rule_version",
+    "entity_id": "5",
+    "detail": {
+      "jurisdiction": "AS-FED",
+      "amount": "13.41",
+      "effective_from": "2026-12-12",
+      "version": 1
+    }
+  },
+  {
+    "id": 99,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "1",
+    "detail": {
+      "employee_id": "AST-0001",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "6.39",
+      "to_shortfall": "6.41",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 100,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "2",
+    "detail": {
+      "employee_id": "AST-0002",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "5.96",
+      "to_shortfall": "5.98",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 101,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "3",
+    "detail": {
+      "employee_id": "AST-0003",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "5.20",
+      "to_shortfall": "5.22",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 102,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "4",
+    "detail": {
+      "employee_id": "AST-0004",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "5.10",
+      "to_shortfall": "5.12",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 103,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "5",
+    "detail": {
+      "employee_id": "AST-0005",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "4.67",
+      "to_shortfall": "4.69",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 104,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "6",
+    "detail": {
+      "employee_id": "AST-0006",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "3.79",
+      "to_shortfall": "3.81",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 105,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "7",
+    "detail": {
+      "employee_id": "AST-0007",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "3.81",
+      "to_shortfall": "3.83",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 106,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "8",
+    "detail": {
+      "employee_id": "AST-0008",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "3.38",
+      "to_shortfall": "3.40",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 107,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "9",
+    "detail": {
+      "employee_id": "AST-0009",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "2.38",
+      "to_shortfall": "2.40",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 108,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "10",
+    "detail": {
+      "employee_id": "AST-0010",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "2.52",
+      "to_shortfall": "2.54",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 109,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "11",
+    "detail": {
+      "employee_id": "AST-0011",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "2.09",
+      "to_shortfall": "2.11",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 110,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "31",
+    "detail": {
+      "employee_id": "AST-0012",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "0.97",
+      "to_shortfall": "0.99",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 111,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "12",
+    "detail": {
+      "employee_id": "AST-0013",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "1.23",
+      "to_shortfall": "1.25",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 112,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "13",
+    "detail": {
+      "employee_id": "AST-0014",
+      "from_rule": 1,
+      "to_rule": 5,
+      "from_shortfall": "0.80",
+      "to_shortfall": "0.82",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 113,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "EVALUATION_RUN",
+    "entity": "evaluation_run",
+    "entity_id": "5",
+    "detail": {
+      "eval_date": "2026-12-12",
+      "trigger": "rule_version:5",
+      "employees": 48,
+      "decisions": {
+        "NON_COMPLIANT": 31,
+        "COMPLIANT": 16,
+        "NOT_APPLICABLE": 1
+      },
+      "ruleset_hash": "825f7e2b46a087312342c9817bda4e39ab3e81bc95fcc19a9ba540a048007ff0"
+    }
+  },
+  {
+    "id": 114,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "REEVALUATION_DONE",
+    "entity": "rule_version",
+    "entity_id": "5",
+    "detail": {
+      "employees": 48,
+      "dates": [
+        "2026-12-12"
+      ]
+    }
+  },
+  {
+    "id": 115,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "PROPOSAL_APPROVED",
+    "entity": "proposal",
+    "entity_id": "13",
+    "detail": {
+      "note": "Daily rate card",
+      "rule_version_id": 6
+    }
+  },
+  {
+    "id": 116,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "RULE_ACTIVATED",
+    "entity": "rule_version",
+    "entity_id": "6",
+    "detail": {
+      "jurisdiction": "AS-BW",
+      "amount": "17.24",
+      "effective_from": "2026-12-12",
+      "version": 1
+    }
+  },
+  {
+    "id": 117,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "14",
+    "detail": {
+      "employee_id": "AST-0030",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "9.33",
+      "to_shortfall": "9.37",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 118,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "15",
+    "detail": {
+      "employee_id": "AST-0032",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "9.87",
+      "to_shortfall": "9.91",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 119,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "16",
+    "detail": {
+      "employee_id": "AST-0033",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "7.91",
+      "to_shortfall": "7.95",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 120,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "17",
+    "detail": {
+      "employee_id": "AST-0034",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "9.01",
+      "to_shortfall": "9.05",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 121,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "18",
+    "detail": {
+      "employee_id": "AST-0035",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "8.58",
+      "to_shortfall": "8.62",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 122,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "19",
+    "detail": {
+      "employee_id": "AST-0037",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "7.72",
+      "to_shortfall": "7.76",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 123,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "20",
+    "detail": {
+      "employee_id": "AST-0038",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "7.29",
+      "to_shortfall": "7.33",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 124,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "21",
+    "detail": {
+      "employee_id": "AST-0039",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "5.09",
+      "to_shortfall": "5.13",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 125,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "22",
+    "detail": {
+      "employee_id": "AST-0040",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "6.43",
+      "to_shortfall": "6.47",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 126,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "23",
+    "detail": {
+      "employee_id": "AST-0041",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "6.00",
+      "to_shortfall": "6.04",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 127,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "27",
+    "detail": {
+      "employee_id": "AST-0042",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "3.69",
+      "to_shortfall": "3.73",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 128,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "24",
+    "detail": {
+      "employee_id": "AST-0043",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "5.14",
+      "to_shortfall": "5.18",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 129,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "25",
+    "detail": {
+      "employee_id": "AST-0044",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "4.71",
+      "to_shortfall": "4.75",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 130,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "28",
+    "detail": {
+      "employee_id": "AST-0045",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "2.28",
+      "to_shortfall": "2.32",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 131,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "26",
+    "detail": {
+      "employee_id": "AST-0046",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "3.85",
+      "to_shortfall": "3.89",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 132,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "29",
+    "detail": {
+      "employee_id": "AST-0047",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "3.42",
+      "to_shortfall": "3.46",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 133,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "30",
+    "detail": {
+      "employee_id": "AST-0048",
+      "from_rule": 2,
+      "to_rule": 6,
+      "from_shortfall": "0.86",
+      "to_shortfall": "0.90",
+      "eval_date": "2026-12-12"
+    }
+  },
+  {
+    "id": 134,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "EVALUATION_RUN",
+    "entity": "evaluation_run",
+    "entity_id": "6",
+    "detail": {
+      "eval_date": "2026-12-12",
+      "trigger": "rule_version:6",
+      "employees": 24,
+      "decisions": {
+        "COMPLIANT": 6,
+        "NON_COMPLIANT": 17,
+        "NOT_APPLICABLE": 1
+      },
+      "ruleset_hash": "e091794c6607da3046f78495503cf73591ca5c4be209e585898e8c2d4b0d465d"
+    }
+  },
+  {
+    "id": 135,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "REEVALUATION_DONE",
+    "entity": "rule_version",
+    "entity_id": "6",
+    "detail": {
+      "employees": 24,
+      "dates": [
+        "2026-12-12"
+      ]
+    }
+  },
+  {
+    "id": 136,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "RULE_SUPERSEDED",
+    "entity": "rule_version",
+    "entity_id": "4",
+    "detail": {
+      "by_proposal": 14
+    }
+  },
+  {
+    "id": 137,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "PROPOSAL_APPROVED",
+    "entity": "proposal",
+    "entity_id": "14",
+    "detail": {
+      "note": "Correction of the 2027 rate",
+      "rule_version_id": 7
+    }
+  },
+  {
+    "id": 138,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "RULE_ACTIVATED",
+    "entity": "rule_version",
+    "entity_id": "7",
+    "detail": {
+      "jurisdiction": "AS-BW",
+      "amount": "17.65",
+      "effective_from": "2027-01-01",
+      "version": 2
+    }
+  },
+  {
+    "id": 139,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "RULE_SUPERSEDED",
+    "entity": "rule_version",
+    "entity_id": "2",
+    "detail": {
+      "by_proposal": 15
+    }
+  },
+  {
+    "id": 140,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "PROPOSAL_APPROVED",
+    "entity": "proposal",
+    "entity_id": "15",
+    "detail": {
+      "note": "Retroactive correction of 2026-12-11; re-evaluates that date",
+      "rule_version_id": 8
+    }
+  },
+  {
+    "id": 141,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "demo-reviewer",
+    "event": "RULE_ACTIVATED",
+    "entity": "rule_version",
+    "entity_id": "8",
+    "detail": {
+      "jurisdiction": "AS-BW",
+      "amount": "17.30",
+      "effective_from": "2026-12-11",
+      "version": 2
+    }
+  },
+  {
+    "id": 142,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "EVALUATION_RUN",
+    "entity": "evaluation_run",
+    "entity_id": "7",
+    "detail": {
+      "eval_date": "2026-12-11",
+      "trigger": "rule_version:8",
+      "employees": 24,
+      "decisions": {
+        "COMPLIANT": 6,
+        "NON_COMPLIANT": 17,
+        "NOT_APPLICABLE": 1
+      },
+      "ruleset_hash": "fada1130e0d9689be305805801f65d3d05ba17966dac66431cd8d9a4c9701c63"
+    }
+  },
+  {
+    "id": 143,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "EVALUATION_RUN",
+    "entity": "evaluation_run",
+    "entity_id": "8",
+    "detail": {
+      "eval_date": "2026-12-12",
+      "trigger": "rule_version:8",
+      "employees": 24,
+      "decisions": {
+        "COMPLIANT": 6,
+        "NON_COMPLIANT": 17,
+        "NOT_APPLICABLE": 1
+      },
+      "ruleset_hash": "e091794c6607da3046f78495503cf73591ca5c4be209e585898e8c2d4b0d465d"
+    }
+  },
+  {
+    "id": 144,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "REEVALUATION_DONE",
+    "entity": "rule_version",
+    "entity_id": "8",
+    "detail": {
+      "employees": 24,
+      "dates": [
+        "2026-12-11",
+        "2026-12-12"
+      ]
+    }
+  },
+  {
+    "id": 145,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "monitor",
+    "event": "PARSE_FAILED",
+    "entity": "snapshot",
+    "entity_id": "5",
+    "detail": {
+      "error": "rate card (aside.rate-card) not found",
+      "hint": "page structure changed; no proposals were created from this snapshot"
+    }
+  },
+  {
+    "id": 146,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "1",
+    "detail": {
+      "employee_id": "AST-0001",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "6.41",
+      "to_shortfall": "6.25",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 147,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "2",
+    "detail": {
+      "employee_id": "AST-0002",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "5.98",
+      "to_shortfall": "5.82",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 148,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "3",
+    "detail": {
+      "employee_id": "AST-0003",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "5.22",
+      "to_shortfall": "5.06",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 149,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "4",
+    "detail": {
+      "employee_id": "AST-0004",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "5.12",
+      "to_shortfall": "4.96",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 150,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "5",
+    "detail": {
+      "employee_id": "AST-0005",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "4.69",
+      "to_shortfall": "4.53",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 151,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "6",
+    "detail": {
+      "employee_id": "AST-0006",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "3.81",
+      "to_shortfall": "3.65",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 152,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "7",
+    "detail": {
+      "employee_id": "AST-0007",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "3.83",
+      "to_shortfall": "3.67",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 153,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "8",
+    "detail": {
+      "employee_id": "AST-0008",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "3.40",
+      "to_shortfall": "3.24",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 154,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "9",
+    "detail": {
+      "employee_id": "AST-0009",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "2.40",
+      "to_shortfall": "2.24",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 155,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "10",
+    "detail": {
+      "employee_id": "AST-0010",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "2.54",
+      "to_shortfall": "2.38",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 156,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "11",
+    "detail": {
+      "employee_id": "AST-0011",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "2.11",
+      "to_shortfall": "1.95",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 157,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "31",
+    "detail": {
+      "employee_id": "AST-0012",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "0.99",
+      "to_shortfall": "0.83",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 158,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "12",
+    "detail": {
+      "employee_id": "AST-0013",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "1.25",
+      "to_shortfall": "1.09",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 159,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "13",
+    "detail": {
+      "employee_id": "AST-0014",
+      "from_rule": 5,
+      "to_rule": 3,
+      "from_shortfall": "0.82",
+      "to_shortfall": "0.66",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 160,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "32",
+    "detail": {
+      "employee_id": "AST-0025",
+      "rule_version_id": 7,
+      "hourly_shortfall": "0.33",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 161,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "14",
+    "detail": {
+      "employee_id": "AST-0030",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "9.37",
+      "to_shortfall": "9.78",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 162,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "15",
+    "detail": {
+      "employee_id": "AST-0032",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "9.91",
+      "to_shortfall": "10.32",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 163,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "16",
+    "detail": {
+      "employee_id": "AST-0033",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "7.95",
+      "to_shortfall": "8.36",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 164,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "17",
+    "detail": {
+      "employee_id": "AST-0034",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "9.05",
+      "to_shortfall": "9.46",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 165,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "18",
+    "detail": {
+      "employee_id": "AST-0035",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "8.62",
+      "to_shortfall": "9.03",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 166,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_OPENED",
+    "entity": "flag",
+    "entity_id": "33",
+    "detail": {
+      "employee_id": "AST-0036",
+      "rule_version_id": 7,
+      "hourly_shortfall": "6.95",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 167,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "19",
+    "detail": {
+      "employee_id": "AST-0037",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "7.76",
+      "to_shortfall": "8.17",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 168,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "20",
+    "detail": {
+      "employee_id": "AST-0038",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "7.33",
+      "to_shortfall": "7.74",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 169,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "21",
+    "detail": {
+      "employee_id": "AST-0039",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "5.13",
+      "to_shortfall": "5.54",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 170,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "22",
+    "detail": {
+      "employee_id": "AST-0040",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "6.47",
+      "to_shortfall": "6.88",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 171,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "23",
+    "detail": {
+      "employee_id": "AST-0041",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "6.04",
+      "to_shortfall": "6.45",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 172,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "27",
+    "detail": {
+      "employee_id": "AST-0042",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "3.73",
+      "to_shortfall": "4.14",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 173,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "24",
+    "detail": {
+      "employee_id": "AST-0043",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "5.18",
+      "to_shortfall": "5.59",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 174,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "25",
+    "detail": {
+      "employee_id": "AST-0044",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "4.75",
+      "to_shortfall": "5.16",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 175,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "28",
+    "detail": {
+      "employee_id": "AST-0045",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "2.32",
+      "to_shortfall": "2.73",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 176,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "26",
+    "detail": {
+      "employee_id": "AST-0046",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "3.89",
+      "to_shortfall": "4.30",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 177,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "29",
+    "detail": {
+      "employee_id": "AST-0047",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "3.46",
+      "to_shortfall": "3.87",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 178,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "FLAG_UPDATED",
+    "entity": "flag",
+    "entity_id": "30",
+    "detail": {
+      "employee_id": "AST-0048",
+      "from_rule": 6,
+      "to_rule": 7,
+      "from_shortfall": "0.90",
+      "to_shortfall": "1.31",
+      "eval_date": "2027-01-01"
+    }
+  },
+  {
+    "id": 179,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "EVALUATION_RUN",
+    "entity": "evaluation_run",
+    "entity_id": "9",
+    "detail": {
+      "eval_date": "2027-01-01",
+      "trigger": "rule_version:3",
+      "employees": 48,
+      "decisions": {
+        "NON_COMPLIANT": 33,
+        "COMPLIANT": 15
+      },
+      "ruleset_hash": "0ac46747627ba79e29ba54dfb19eb6b533aa5c3d8d924e2a22e7f67db02e8bdd"
+    }
+  },
+  {
+    "id": 180,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "REEVALUATION_DONE",
+    "entity": "rule_version",
+    "entity_id": "3",
+    "detail": {
+      "employees": 48,
+      "dates": [
+        "2027-01-01"
+      ]
+    }
+  },
+  {
+    "id": 181,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "REEVALUATION_SKIPPED",
+    "entity": "rule_version",
+    "entity_id": "4",
+    "detail": {
+      "reason": "rule superseded before it took effect"
+    }
+  },
+  {
+    "id": 182,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "EVALUATION_RUN",
+    "entity": "evaluation_run",
+    "entity_id": "10",
+    "detail": {
+      "eval_date": "2027-01-01",
+      "trigger": "rule_version:7",
+      "employees": 24,
+      "decisions": {
+        "NON_COMPLIANT": 19,
+        "COMPLIANT": 5
+      },
+      "ruleset_hash": "0ac46747627ba79e29ba54dfb19eb6b533aa5c3d8d924e2a22e7f67db02e8bdd"
+    }
+  },
+  {
+    "id": 183,
+    "at": "2026-12-11T13:30:02+00:00",
+    "actor": "scheduler",
+    "event": "REEVALUATION_DONE",
+    "entity": "rule_version",
+    "entity_id": "7",
+    "detail": {
+      "employees": 24,
+      "dates": [
+        "2027-01-01"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1979 @@
+[
+  {
+    "actual_hourly_wage": "7.00",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0001",
+    "estimated_weekly_underpayment": "125.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "6.25",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 7 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "7.00 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 6.250000 x 20 h = 125.00 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "7.43",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0002",
+    "estimated_weekly_underpayment": "186.24",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "5.82",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 7.43 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "7.43 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 5.820000 x 32 h = 186.24 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "8.19",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0003",
+    "estimated_weekly_underpayment": "177.10",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "5.06",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 14906 / (35 h x 52 weeks) = 8.190110 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "8.19 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 5.059890 x 35 h = 177.10 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "8.29",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0004",
+    "estimated_weekly_underpayment": "186.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "4.96",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 8.29 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "8.29 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 4.960000 x 37.5 h = 186.00 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "8.72",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0005",
+    "estimated_weekly_underpayment": "181.20",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "4.53",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 8.72 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "8.72 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 4.530000 x 40 h = 181.20 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "9.60",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0006",
+    "estimated_weekly_underpayment": "73.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "3.65",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 9984 / (20 h x 52 weeks) = 9.600000 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "9.60 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 3.650000 x 20 h = 73.00 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "9.58",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0007",
+    "estimated_weekly_underpayment": "117.44",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "3.67",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 9.58 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "9.58 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 3.670000 x 32 h = 117.44 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "10.01",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0008",
+    "estimated_weekly_underpayment": "113.40",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "3.24",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 10.01 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "10.01 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 3.240000 x 35 h = 113.40 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "11.01",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0009",
+    "estimated_weekly_underpayment": "84.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "2.24",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 21470 / (37.5 h x 52 weeks) = 11.010256 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "11.01 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 2.239744 x 37.5 h = 84.00 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "10.87",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0010",
+    "estimated_weekly_underpayment": "95.20",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "2.38",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 10.87 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "10.87 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 2.380000 x 40 h = 95.20 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "11.30",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0011",
+    "estimated_weekly_underpayment": "39.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "1.95",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 11.3 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "11.30 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 1.950000 x 20 h = 39.00 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "12.42",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0012",
+    "estimated_weekly_underpayment": "26.56",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "0.83",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 20667 / (32 h x 52 weeks) = 12.420072 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "12.42 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 0.829928 x 32 h = 26.56 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "12.16",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0013",
+    "estimated_weekly_underpayment": "38.15",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "1.09",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 12.16 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "12.16 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 1.090000 x 35 h = 38.15 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "12.59",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0014",
+    "estimated_weekly_underpayment": "24.75",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": "0.66",
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 12.59 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "12.59 < 13.25 -> NON_COMPLIANT",
+      "Weekly underpayment 0.660000 x 37.5 h = 24.75 AST"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "13.83",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0015",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": null,
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 28766 / (40 h x 52 weeks) = 13.829808 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "13.83 >= 13.25 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "13.45",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0016",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": null,
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 13.45 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "13.45 >= 13.25 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "13.88",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0017",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": null,
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 13.88 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "13.88 >= 13.25 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "15.24",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0018",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": null,
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 27737 / (35 h x 52 weeks) = 15.240110 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "15.24 >= 13.25 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "14.74",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0019",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": null,
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 14.74 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "14.74 >= 13.25 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "15.17",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0020",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": null,
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 15.17 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "15.17 >= 13.25 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "16.65",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0021",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": null,
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 17316 / (20 h x 52 weeks) = 16.650000 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "16.65 >= 13.25 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "16.03",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0022",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": null,
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 16.03 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "16.03 >= 13.25 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "16.46",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0023",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": null,
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Hourly rate 16.46 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "16.46 >= 13.25 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "18.06",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      }
+    ],
+    "controlling_jurisdiction": "AS-FED",
+    "controlling_minimum_wage": "13.25",
+    "controlling_rule_version": "AS-FED@2027-01-01#v1",
+    "controlling_rule_version_id": 3,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0024",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Final notice August 5, 2026 AFWA-2026-0042 Minimum Wage Rate for Covered Employees \u2014 2027 The Asterian federal minimum wage for covered, nonexempt employees will increase to 13.25 AST per hour effective January 1, 2027. Published Read notice \u2192 Structured notice details Jurisdiction Federation of Asteria Publication status Published Source version 1.0 Review requirement Human approval required before rule activation",
+    "hourly_shortfall": null,
+    "run_id": 9,
+    "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Federal Territory -> jurisdictions ['AS-FED']",
+      "Salary 35217 / (37.5 h x 52 weeks) = 18.060000 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Controlling: AS-FED at 13.25 AST/h (higher rate is more protective)",
+      "18.06 >= 13.25 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Federal Territory"
+  },
+  {
+    "actual_hourly_wage": "17.32",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0025",
+    "estimated_weekly_underpayment": "13.20",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "0.33",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 17.32 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "17.32 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 0.330000 x 40 h = 13.20 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "17.75",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0026",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": null,
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 17.75 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "17.75 >= 17.65 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "19.47",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0027",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": null,
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 32398 / (32 h x 52 weeks) = 19.469952 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "19.47 >= 17.65 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "18.61",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0028",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": null,
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 18.61 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "18.61 >= 17.65 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "19.04",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0029",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": null,
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 19.04 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "19.04 >= 17.65 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "7.88",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0030",
+    "estimated_weekly_underpayment": "390.81",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "9.78",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 16390 / (40 h x 52 weeks) = 7.879808 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "7.88 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 9.770192 x 40 h = 390.81 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "19.90",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "COMPLIANT",
+    "employee_id": "AST-0031",
+    "estimated_weekly_underpayment": null,
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": null,
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 19.9 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "19.90 >= 17.65 -> COMPLIANT"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "7.33",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0032",
+    "estimated_weekly_underpayment": "330.24",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "10.32",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 7.33 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "7.33 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 10.320000 x 32 h = 330.24 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "9.29",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0033",
+    "estimated_weekly_underpayment": "292.60",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "8.36",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 16908 / (35 h x 52 weeks) = 9.290110 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "9.29 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 8.359890 x 35 h = 292.60 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "8.19",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0034",
+    "estimated_weekly_underpayment": "354.75",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "9.46",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 8.19 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "8.19 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 9.460000 x 37.5 h = 354.75 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "8.62",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0035",
+    "estimated_weekly_underpayment": "361.20",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "9.03",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 8.62 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "8.62 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 9.030000 x 40 h = 361.20 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "10.70",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0036",
+    "estimated_weekly_underpayment": "139.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "6.95",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 11128 / (20 h x 52 weeks) = 10.700000 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "10.70 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 6.950000 x 20 h = 139.00 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "9.48",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0037",
+    "estimated_weekly_underpayment": "261.44",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "8.17",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 9.48 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "9.48 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 8.170000 x 32 h = 261.44 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "9.91",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0038",
+    "estimated_weekly_underpayment": "270.90",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "7.74",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 9.91 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "9.91 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 7.740000 x 35 h = 270.90 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "12.11",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0039",
+    "estimated_weekly_underpayment": "207.75",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "5.54",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 23615 / (37.5 h x 52 weeks) = 12.110256 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "12.11 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 5.539744 x 37.5 h = 207.75 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "10.77",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0040",
+    "estimated_weekly_underpayment": "275.20",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "6.88",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 10.77 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "10.77 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 6.880000 x 40 h = 275.20 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "11.20",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0041",
+    "estimated_weekly_underpayment": "129.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "6.45",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 11.2 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "11.20 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 6.450000 x 20 h = 129.00 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "13.52",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0042",
+    "estimated_weekly_underpayment": "132.17",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "4.14",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 22497 / (32 h x 52 weeks) = 13.519832 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "13.52 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 4.130168 x 32 h = 132.17 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "12.06",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0043",
+    "estimated_weekly_underpayment": "195.65",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "5.59",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 12.06 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "12.06 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 5.590000 x 35 h = 195.65 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "12.49",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0044",
+    "estimated_weekly_underpayment": "193.50",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "5.16",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 12.49 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "12.49 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 5.160000 x 37.5 h = 193.50 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "14.93",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0045",
+    "estimated_weekly_underpayment": "108.81",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "2.73",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 31054 / (40 h x 52 weeks) = 14.929808 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "14.93 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 2.720192 x 40 h = 108.81 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "13.35",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0046",
+    "estimated_weekly_underpayment": "86.00",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "4.30",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 13.35 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "13.35 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 4.300000 x 20 h = 86.00 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "13.78",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0047",
+    "estimated_weekly_underpayment": "123.84",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "3.87",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Hourly rate 13.78 AST",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "13.78 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 3.870000 x 32 h = 123.84 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  },
+  {
+    "actual_hourly_wage": "16.34",
+    "candidate_rules": [
+      {
+        "amount": "13.25",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-FED",
+        "rule_version_id": 3,
+        "source_url": "https://asterian-federal-wage-site.vercel.app/#AFWA-2026-0042",
+        "version": 1
+      },
+      {
+        "amount": "17.65",
+        "effective_from": "2027-01-01",
+        "jurisdiction": "AS-BW",
+        "rule_version_id": 7,
+        "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+        "version": 2
+      }
+    ],
+    "controlling_jurisdiction": "AS-BW",
+    "controlling_minimum_wage": "17.65",
+    "controlling_rule_version": "AS-BW@2027-01-01#v2",
+    "controlling_rule_version_id": 7,
+    "currency": "AST",
+    "decision": "NON_COMPLIANT",
+    "employee_id": "AST-0048",
+    "estimated_weekly_underpayment": "45.85",
+    "evaluated_at": "2026-12-11T13:30:02+00:00",
+    "evaluation_date": "2027-01-01",
+    "evidence": "Correction December 12, 2026 BDL-2026-0130 Correction to 2027 State Minimum Wage Adjustment BDL-2026-0117 is corrected: Bellwether\u2019s minimum wage will increase to 17.65 AST per hour effective January 1, 2027. Published details Jurisdiction State of Bellwether Publication status Published Source version 1.0",
+    "hourly_shortfall": "1.31",
+    "run_id": 10,
+    "source_url": "https://bellwether-state-wage-site.vercel.app/#BDL-2026-0130",
+    "trace": [
+      "Evaluation date 2027-01-01",
+      "Work location Bellwether -> jurisdictions ['AS-FED', 'AS-BW']",
+      "Salary 29739 / (35 h x 52 weeks) = 16.340110 AST/h (compared at full precision)",
+      "Candidate AS-FED: 13.25 AST/h from 2027-01-01 (rule version 3 v1)",
+      "Candidate AS-BW: 17.65 AST/h from 2027-01-01 (rule version 7 v2)",
+      "Controlling: AS-BW at 17.65 AST/h (higher rate is more protective)",
+      "16.34 < 17.65 -> NON_COMPLIANT",
+      "Weekly underpayment 1.309890 x 35 h = 45.85 AST"
+    ],
+    "work_jurisdiction": "Bellwether"
+  }
+]

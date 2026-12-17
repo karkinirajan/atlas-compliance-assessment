@@ -1,0 +1,49 @@
+employee_id,work_state,pay_basis,hourly_rate_ast,annual_salary_ast,scheduled_hours_per_week,currency,employment_status,minimum_wage_coverage,start_date,home_state
+AST-0001,Federal Territory,Hourly,7,,20,AST,Active,Covered,44927,Federal Territory
+AST-0002,Federal Territory,Hourly,7.43,,32,AST,Active,Covered,45324,Federal Territory
+AST-0003,Federal Territory,Annual Salary,,14906,35,AST,Active,Covered,45719,Federal Territory
+AST-0004,Federal Territory,Hourly,8.29,,37.5,AST,Active,Covered,46116,Federal Territory
+AST-0005,Federal Territory,Hourly,8.72,,40,AST,Active,Covered,45051,Federal Territory
+AST-0006,Federal Territory,Annual Salary,,9984,20,AST,Active,Covered,45449,Federal Territory
+AST-0007,Federal Territory,Hourly,9.58,,32,AST,Active,Covered,45845,Federal Territory
+AST-0008,Federal Territory,Hourly,10.01,,35,AST,Active,Covered,46242,Federal Territory
+AST-0009,Federal Territory,Annual Salary,,21470,37.5,AST,Active,Covered,45178,Federal Territory
+AST-0010,Federal Territory,Hourly,10.87,,40,AST,Active,Covered,45575,Federal Territory
+AST-0011,Federal Territory,Hourly,11.3,,20,AST,Active,Covered,45972,Federal Territory
+AST-0012,Federal Territory,Annual Salary,,20667,32,AST,Active,Covered,46368,Federal Territory
+AST-0013,Federal Territory,Hourly,12.16,,35,AST,Active,Covered,44939,Federal Territory
+AST-0014,Federal Territory,Hourly,12.59,,37.5,AST,Active,Covered,45336,Federal Territory
+AST-0015,Federal Territory,Annual Salary,,28766,40,AST,Active,Covered,45731,Federal Territory
+AST-0016,Federal Territory,Hourly,13.45,,20,AST,Active,Covered,46128,Federal Territory
+AST-0017,Federal Territory,Hourly,13.88,,32,AST,Active,Covered,45063,Federal Territory
+AST-0018,Federal Territory,Annual Salary,,27737,35,AST,Active,Covered,45461,Federal Territory
+AST-0019,Federal Territory,Hourly,14.74,,37.5,AST,Active,Covered,45857,Federal Territory
+AST-0020,Federal Territory,Hourly,15.17,,40,AST,Active,Covered,46254,Federal Territory
+AST-0021,Federal Territory,Annual Salary,,17316,20,AST,Active,Covered,45170,Federal Territory
+AST-0022,Federal Territory,Hourly,16.03,,32,AST,Active,Covered,45567,Federal Territory
+AST-0023,Federal Territory,Hourly,16.46,,35,AST,Active,Covered,45964,Federal Territory
+AST-0024,Federal Territory,Annual Salary,,35217,37.5,AST,Active,Covered,46360,Federal Territory
+AST-0025,Bellwether,Hourly,17.32,,40,AST,Active,Covered,44931,Bellwether
+AST-0026,Bellwether,Hourly,17.75,,20,AST,Active,Covered,45328,Bellwether
+AST-0027,Bellwether,Annual Salary,,32398,32,AST,Active,Covered,45723,Bellwether
+AST-0028,Bellwether,Hourly,18.61,,35,AST,Active,Covered,46120,Bellwether
+AST-0029,Bellwether,Hourly,19.04,,37.5,AST,Active,Covered,45055,Bellwether
+AST-0030,Bellwether,Annual Salary,,16390,40,AST,Active,Covered,45453,Bellwether
+AST-0031,Bellwether,Hourly,19.9,,20,AST,Active,Covered,45849,Bellwether
+AST-0032,Bellwether,Hourly,7.33,,32,AST,Active,Covered,46246,Bellwether
+AST-0033,Bellwether,Annual Salary,,16908,35,AST,Active,Covered,45182,Bellwether
+AST-0034,Bellwether,Hourly,8.19,,37.5,AST,Active,Covered,45579,Bellwether
+AST-0035,Bellwether,Hourly,8.62,,40,AST,Active,Covered,45976,Bellwether
+AST-0036,Bellwether,Annual Salary,,11128,20,AST,Active,Covered,46372,Bellwether
+AST-0037,Bellwether,Hourly,9.48,,32,AST,Active,Covered,44943,Bellwether
+AST-0038,Bellwether,Hourly,9.91,,35,AST,Active,Covered,45340,Bellwether
+AST-0039,Bellwether,Annual Salary,,23615,37.5,AST,Active,Covered,45735,Bellwether
+AST-0040,Bellwether,Hourly,10.77,,40,AST,Active,Covered,46132,Bellwether
+AST-0041,Bellwether,Hourly,11.2,,20,AST,Active,Covered,45047,Bellwether
+AST-0042,Bellwether,Annual Salary,,22497,32,AST,Active,Covered,45445,Bellwether
+AST-0043,Bellwether,Hourly,12.06,,35,AST,Active,Covered,45841,Bellwether
+AST-0044,Bellwether,Hourly,12.49,,37.5,AST,Active,Covered,46238,Bellwether
+AST-0045,Bellwether,Annual Salary,,31054,40,AST,Active,Covered,45174,Bellwether
+AST-0046,Bellwether,Hourly,13.35,,20,AST,Active,Covered,45571,Bellwether
+AST-0047,Bellwether,Hourly,13.78,,32,AST,Active,Covered,45968,Bellwether
+AST-0048,Bellwether,Annual Salary,,29739,35,AST,Active,Covered,46364,Bellwether

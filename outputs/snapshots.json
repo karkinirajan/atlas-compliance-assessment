@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "source_id": "afwa",
+    "url": "https://asterian-federal-wage-site.vercel.app/",
+    "fetched_at": "2026-12-11T13:30:01+00:00",
+    "origin": "replay",
+    "sha256": "a8db2716df656db7a9f1bfb967f5d1abdc3c747f4821dbc12cabc7d94105778a",
+    "parse_ok": 1,
+    "parse_error": null
+  },
+  {
+    "id": 2,
+    "source_id": "bdl",
+    "url": "https://bellwether-state-wage-site.vercel.app/",
+    "fetched_at": "2026-12-11T13:30:02+00:00",
+    "origin": "replay",
+    "sha256": "9beb5a341a4285b834df4d6c93c71335f782412605813ba5bc92db3e5457f464",
+    "parse_ok": 1,
+    "parse_error": null
+  },
+  {
+    "id": 3,
+    "source_id": "afwa",
+    "url": "https://asterian-federal-wage-site.vercel.app/",
+    "fetched_at": "2026-12-11T13:30:02+00:00",
+    "origin": "replay",
+    "sha256": "9903c03df95d7770a974b076adb07bfac431f3eba95b1b56e13c1914f7137cd1",
+    "parse_ok": 1,
+    "parse_error": null
+  },
+  {
+    "id": 4,
+    "source_id": "bdl",
+    "url": "https://bellwether-state-wage-site.vercel.app/",
+    "fetched_at": "2026-12-11T13:30:02+00:00",
+    "origin": "replay",
+    "sha256": "51502cde732cb730c1e46daf99b93a597c858fc1033ef30a45c8fdf80717dc78",
+    "parse_ok": 1,
+    "parse_error": null
+  },
+  {
+    "id": 5,
+    "source_id": "afwa",
+    "url": "https://asterian-federal-wage-site.vercel.app/",
+    "fetched_at": "2026-12-11T13:30:02+00:00",
+    "origin": "replay",
+    "sha256": "3aab91f3754794e3ed29237b5ed1bf0ea2c99e1d403f40ae01818d84fb2bd657",
+    "parse_ok": 0,
+    "parse_error": "rate card (aside.rate-card) not found"
+  }
+]
